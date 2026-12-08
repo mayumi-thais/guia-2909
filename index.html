@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia do Hóspede | 2909H Condomínio VN Millennium</title>
+<meta name="claude:search" content="Trilingual guest guide for a short-term rental apartment, read on a phone after scanning a QR code. Guests find the address and contacts, how the apartment works, house rules, building amenities with photos, neighbourhood picks and check-out steps, with a Portuguese/English/Spanish switch and section links in a sticky header. Black-and-white editorial look with italic serif headings, thin line icons and generous white space; also called a house manual or welcome book.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400;1,500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, warm hosting: calm, airy, exact
+   IDEA the printed guest manual on the table (Canva original), made scrollable
+   PICTURE the building facade, then large amenity photos beside each line
+   COLOUR white paper, near-black ink, soft grey panels; night = same in reverse
+   TYPE Playfair Display italic for titles + Poppins light for text (same as the Canva guide)
+   LAYOUT phone first, one column with wide gaps; tiles go 2-3 across on wider screens */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#151515,#efefef);--mute:light-dark(#6a6a6a,#a3a3a3);--line:light-dark(#e6e6e6,#2b2b2b);--soft:light-dark(#f6f6f5,#1c1c1c);--chip:light-dark(#151515,#efefef);--chipink:light-dark(#ffffff,#121212)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[lang=en] .pt,:root[lang=es] .pt{display:none!important}:root:not([lang=en]) .en{display:none!important}:root:not([lang=es]) .es{display:none!important}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.65 Poppins,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em;line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0}
+b,strong{font-weight:500}
+a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1000px;margin:0 auto;padding-inline:max(5vw,20px)}
+.mute{color:var(--mute)}
+.nw{white-space:nowrap}
+.ico{width:26px;height:26px;flex:none;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+<symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2.5 8.8a14 14 0 0 1 19 0M5.5 12.2a9.5 9.5 0 0 1 13 0M8.6 15.5a5 5 0 0 1 6.8 0"/><circle cx="12" cy="19" r=".9"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9.5L5 20v-4H4z"/></symbol>
+<symbol id="i-bell" viewBox="0 0 24 24"><path d="M3.5 18h17M5.5 18a6.5 6.5 0 0 1 13 0M12 9.5V7M10 7h4"/></symbol>
+<symbol id="i-door" viewBox="0 0 24 24"><path d="M6 21V3h12v18M3.5 21h17"/><circle cx="14.5" cy="12" r=".9"/></symbol>
+<symbol id="i-curtain" viewBox="0 0 24 24"><path d="M3 3.5h18M5 3.5c2.6 5.2 2.6 11.6 0 17h4c-1.6-5.4-1.6-11.8 0-17M19 3.5c-2.6 5.2-2.6 11.6 0 17h-4c1.6-5.4 1.6-11.8 0-17"/></symbol>
+<symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.5 4.5 12 6l2.5-1.5M9.5 19.5 12 18l2.5 1.5"/></symbol>
+<symbol id="i-rain" viewBox="0 0 24 24"><path d="M7 15a4 4 0 1 1 1-7.9A5.5 5.5 0 0 1 18.4 9 3.2 3.2 0 0 1 17.5 15zM8.5 18l-1 2.5M12.5 18l-1 2.5M16.5 18l-1 2.5"/></symbol>
+<symbol id="i-balcony" viewBox="0 0 24 24"><path d="M4 21V3.5h16V21M12 3.5V14M3 21h18M3 14h18M7 14v7M17 14v7"/></symbol>
+<symbol id="i-tv" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="12" rx="1.5"/><path d="M8 20.5h8M12 16.5v4"/></symbol>
+<symbol id="i-wash" viewBox="0 0 24 24"><rect x="4.5" y="3" width="15" height="18" rx="2"/><path d="M4.5 7h15"/><circle cx="12" cy="14" r="4"/><circle cx="8" cy="5" r=".5"/></symbol>
+<symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9.5 7V4h5v3M6 7l1 13.5h10L18 7M10 11v6M14 11v6"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="5.5" y="11" width="13" height="10" rx="1.5"/><path d="M8.5 11V8a3.5 3.5 0 0 1 7 0v3"/></symbol>
+<symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2.2l2.3 11h10.3L20 8H6.4"/><circle cx="9.5" cy="19.5" r="1.2"/><circle cx="16.5" cy="19.5" r="1.2"/></symbol>
+<symbol id="i-box" viewBox="0 0 24 24"><path d="M3.5 7.5 12 3.5l8.5 4v9L12 20.5l-8.5-4zM3.5 7.5 12 11.5l8.5-4M12 11.5v9"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M5 20.5a7 7 0 0 1 14 0"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M19.5 14.5A8 8 0 1 1 9.5 4.5a6.4 6.4 0 0 0 10 10z"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3.5h3.5l1.8 4.5-2.3 1.5a11 11 0 0 0 6.5 6.5l1.5-2.3 4.5 1.8V19a1.5 1.5 0 0 1-1.6 1.5C10.6 20 4 13.4 3.5 5.1A1.5 1.5 0 0 1 5 3.5z"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4M9 15l2 2 4-4"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol>
+</svg>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;height:52px}
+.brand{display:none;flex:none;font-size:13px;white-space:nowrap}
+.brand b{font-weight:500}
+@media(min-width:960px){.brand{display:block}}
+.lang{display:flex;border:1px solid var(--ink);border-radius:999px;padding:2px;flex:none;margin-left:auto}
+.lang button{font:500 11px Poppins,sans-serif;min-width:36px;height:28px;border:0;border-radius:999px;background:transparent;color:var(--ink);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--chip);color:var(--chipink)}
+.nav{flex:1 1 auto;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;align-self:stretch;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent)}
+@media(min-width:720px){.nav{-webkit-mask-image:none;mask-image:none}}
+@media(min-width:960px){.nav{justify-content:center}}
+.nav a:first-child{padding-left:0}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:none;text-decoration:none;font-size:13px;font-weight:400;color:var(--mute);padding:0 9px;height:100%;display:inline-flex;align-items:center;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.nav a:hover{color:var(--ink)}
+.nav a.on{color:var(--ink);border-bottom-color:var(--ink)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+</style>
+<header class="top">
+  <div class="wrap bar">
+    <div class="brand"><b><span class="pt">Condomínio VN Millennium</span><span class="en">VN Millennium Condominium</span><span class="es">Condominio VN Millennium</span></b></div>
+    <nav class="nav" id="nav" aria-label="Seções">
+    <a href="#chegada" data-open="1"><span class="pt">Chegada</span><span class="en">Arrival</span><span class="es">Llegada</span></a>
+    <a href="#essencial"><span class="pt">Essencial</span><span class="en">Essentials</span><span class="es">Lo esencial</span></a>
+    <a href="#apartamento"><span class="pt">Apartamento</span><span class="en">Apartment</span><span class="es">Apartamento</span></a>
+    <a href="#predio"><span class="pt">Prédio</span><span class="en">Building</span><span class="es">Edificio</span></a>
+    <a href="#regiao"><span class="pt">Região</span><span class="en">Neighbourhood</span><span class="es">Barrio</span></a>
+    <a href="#saida"><span class="pt">Antes de ir</span><span class="en">Check-out</span><span class="es">Salida</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Idioma / Language / Idioma">
+      <button type="button" id="lang-pt" data-l="pt" aria-pressed="true">PT</button>
+      <button type="button" id="lang-en" data-l="en" aria-pressed="false">EN</button>
+      <button type="button" id="lang-es" data-l="es" aria-pressed="false">ES</button>
+    </div>
+  </div>
+</header>
+
+<style>
+.hero img{width:100%;height:clamp(240px,48svh,540px);object-fit:cover;object-position:50% 70%}
+.intro{padding-block:clamp(36px,6vw,64px) 0;display:grid;gap:18px}
+.intro h1{font-size:clamp(42px,9vw,68px)}
+.intro .sub{font-size:15px;color:var(--mute)}
+.intro .txt{max-width:58ch;font-size:17px}
+</style>
+<div class="hero"><img src="img/fachada.webp" alt="Fachada do Condomínio VN Millennium ao entardecer" width="1100" height="733"></div>
+<section class="wrap intro">
+  <p class="sub"><span class="pt">Condomínio VN Millennium</span><span class="en">VN Millennium Condominium</span><span class="es">Condominio VN Millennium</span> | <span class="pt">Apto</span><span class="en">Apt</span><span class="es">Apto.</span> 2909H</p>
+  <h1><span class="pt">Guia do Hóspede</span><span class="en">Guest Guide</span><span class="es">Guía del huésped</span></h1>
+  <p class="txt pt"><b>Que bom ter você aqui.</b> Este apartamento é nosso, e cuidamos dele com carinho. Montamos este guia para que você encontre tudo rápido e aproveite o prédio inteiro, que é uma das melhores partes de ficar aqui.</p>
+  <p class="txt en"><b>So glad to have you here.</b> This apartment is ours, and we look after it with care. We put this guide together so you can find everything quickly and enjoy the whole building, one of the best parts of staying here.</p><p class="txt es"><b>Qué bueno tenerte aquí.</b> Este apartamento es nuestro y lo cuidamos con cariño. Preparamos esta guía para que encuentres todo rápido y disfrutes de todo el edificio, una de las mejores partes de quedarse aquí.</p>
+</section>
+
+<style>
+.arrive{margin-top:clamp(40px,6vw,64px);border:1px solid var(--ink);border-radius:18px;overflow:hidden}
+.arrive summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 24px;min-height:72px}
+.arrive summary::-webkit-details-marker{display:none}
+.arrive summary h2{font-size:clamp(24px,5vw,30px)}
+.arrive summary small{display:block;font:300 14px/1.5 Poppins,sans-serif;color:var(--mute);margin-top:6px}
+.plus{flex:none;width:36px;height:36px;border-radius:50%;background:var(--chip);color:var(--chipink);display:grid;place-items:center;font:300 24px/1 Poppins,sans-serif;transition:transform .25s}
+.arrive[open] .plus{transform:rotate(45deg)}
+.arr{border-top:1px solid var(--line);padding:28px 24px 32px;display:grid;gap:32px;grid-template-columns:minmax(0,1fr)}
+.arr h3{font-size:22px;margin-bottom:10px}
+.arr p+p{margin-top:10px}
+.arr ul{margin:10px 0 0;padding-left:20px}
+.arr li{margin-bottom:4px}
+.a-foto{border-radius:12px;width:100%;aspect-ratio:3/2;object-fit:cover}
+.lnk{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:6px 0 2px;min-height:36px;border:0;border-bottom:1px solid var(--ink);background:none;color:var(--ink);font:400 15px Poppins,sans-serif;cursor:pointer}
+.lnk .ico{width:15px;height:15px}
+.lnk:hover{opacity:.7}
+.note{background:var(--soft);color:var(--ink);border-radius:16px;padding:26px 24px 28px}
+.note a{color:inherit}
+.nh{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.nh h3{margin:0}
+.nico{width:30px;height:30px}
+.nlead{font-weight:400;font-size:17px;line-height:1.55;margin-bottom:18px}
+@media(min-width:760px){.arr{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:48px;row-gap:44px;padding:36px 32px 40px;grid-template-areas:"note note" "ent foto" "apt foto" "bag foto" "car foto";align-items:start}.a-note{grid-area:note}.a-ent{grid-area:ent}.a-foto{grid-area:foto;position:sticky;top:80px}.a-apt{grid-area:apt}.a-bag{grid-area:bag}.a-car{grid-area:car}}
+</style>
+<section class="wrap" id="chegada">
+  <details class="arrive" id="arrive">
+    <summary>
+      <div>
+        <h2><span class="pt">Chegando? Veja como entrar</span><span class="en">Arriving? How to get in</span><span class="es">¿Llegando? Cómo entrar</span></h2>
+        <small><span class="pt">Envie seus dados até 48h antes · check-in a partir das 15h</span><span class="en">Send your details up to 48h before · check-in from 3pm</span><span class="es">Envía tus datos hasta 48 h antes · check-in desde las 15 h</span></small>
+      </div>
+      <span class="plus" aria-hidden="true">+</span>
+    </summary>
+    <div class="arr">
+      <div class="note a-note">
+        <div class="nh"><svg class="ico nico" aria-hidden="true"><use href="#i-cal"/></svg><h3><span class="pt">Envie seus dados até 48h antes</span><span class="en">Send your details up to 48h before</span><span class="es">Envía tus datos hasta 48 h antes</span></h3></div>
+        <p class="pt nlead">O condomínio exige o cadastro de todos os hóspedes. Com os dados em mãos antes da chegada, deixamos sua entrada liberada e o check-in fica muito mais rápido.</p>
+        <p class="en nlead">The condominium requires every guest to be registered. With your details before you arrive, we get your access cleared and check-in is much faster.</p><p class="es nlead">El condominio exige el registro de todos los huéspedes. Con tus datos antes de la llegada, dejamos tu acceso autorizado y el check-in es mucho más rápido.</p>
+        <p class="pt">Responda a mensagem do Airbnb com, para cada hóspede:</p>
+        <p class="en">Reply to the Airbnb message with, for each guest:</p><p class="es">Responde el mensaje de Airbnb con, para cada huésped:</p>
+        <ul class="pt"><li>Nome completo</li><li>Número do CPF</li><li>Foto do documento com foto (RG, CNH ou passaporte)</li><li>Uma foto do rosto, tipo selfie</li></ul>
+        <ul class="en"><li>Full name</li><li>CPF number (Brazilian guests)</li><li>Photo of an ID with photo (RG, CNH or passport)</li><li>A face photo, like a selfie</li></ul><ul class="es"><li>Nombre completo</li><li>Número de CPF (huéspedes brasileños)</li><li>Foto de un documento con foto (RG, CNH o pasaporte)</li><li>Una foto del rostro, tipo selfie</li></ul>
+        <p class="pt" style="margin-top:14px">E também: horário previsto de chegada e, se vier de carro, placa, modelo e cor.</p>
+        <p class="en" style="margin-top:14px">Also: expected arrival time and, if driving, plate, model and colour.</p><p class="es" style="margin-top:14px">Y también: hora prevista de llegada y, si vienes en auto, placa, modelo y color.</p>
+      </div>
+      <div class="a-ent">
+        <h3><span class="pt">Entrada</span><span class="en">Getting in</span><span class="es">Entrada</span></h3>
+        <p><a href="https://maps.app.goo.gl/SYi9bnuQuvvvVJZE9">Rua Chilon, 184, Itaim Bibi</a></p>
+        <p class="pt">Entrada de pedestres pelo <b>lado esquerdo da portaria</b> (foto). Apresente seu documento: o porteiro já vai estar com o seu nome pré-cadastrado.</p>
+        <p class="en">Pedestrian entrance on the <b>left side of the front desk</b> (photo). Show your ID: the doorman will already have your name pre-registered.</p><p class="es">Entrada peatonal por el <b>lado izquierdo de la portería</b> (foto). Muestra tu documento: el portero ya tendrá tu nombre registrado.</p>
+      </div>
+      <img class="a-foto" src="img/portaria.webp" alt="Portaria do Condomínio VN Millennium, entrada de pedestres à esquerda" width="760" height="507" loading="lazy">
+      <div class="a-apt">
+        <h3><span class="pt">Apartamento</span><span class="en">Apartment</span><span class="es">Apartamento</span></h3>
+        <p class="pt">Torre Hype · andar 29 · apto 2909. Fechadura eletrônica: <b>a senha chega pela mensagem do Airbnb</b>.</p>
+        <p class="en">Torre Hype · 29th floor · apt 2909. Electronic lock: <b>the code is sent in your Airbnb message</b>.</p><p class="es">Torre Hype · piso 29 · apto. 2909. Cerradura electrónica: <b>la clave llega en el mensaje de Airbnb</b>.</p>
+      </div>
+      <div class="a-bag">
+        <h3><span class="pt">Bagagem</span><span class="en">Luggage</span><span class="es">Equipaje</span></h3>
+        <p class="pt">A portaria não guarda bagagem antes do check-in, às 15h.</p>
+        <p class="en">The front desk doesn't store luggage before check-in at 3pm.</p><p class="es">La portería no guarda equipaje antes del check-in, a las 15 h.</p>
+      </div>
+      <div class="a-car">
+        <h3><span class="pt">Se vier de carro</span><span class="en">Coming by car</span><span class="es">Si vienes en auto</span></h3>
+        <p class="pt">Ao entrar, abaixe o vidro e acenda a luz interna para identificação. Use apenas as <b>vagas com faixa amarela</b>, nunca as vagas privativas (sujeito a multa). Depois de estacionar, siga a faixa amarela no chão até os elevadores corretos.</p>
+        <p class="en">When you drive in, lower the window and turn on the interior light for identification. Use only the <b>spaces marked with a yellow stripe</b>, never the private spaces (fines apply). After parking, follow the yellow line on the floor to the right elevators.</p><p class="es">Al entrar, baja la ventanilla y enciende la luz interior para identificarte. Usa solo los <b>espacios marcados con franja amarilla</b>, nunca los privados (sujeto a multa). Después de estacionar, sigue la franja amarilla del piso hasta los ascensores correctos.</p>
+        <button class="lnk fly" type="button" data-f="img/flyer_vagas.webp"><span class="pt">Ver aviso das vagas</span><span class="en">See the parking notice (in Portuguese)</span><span class="es">Ver el aviso de estacionamiento (en portugués)</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+  </details>
+</section>
+
+<style>
+.sec{padding-top:clamp(80px,11vw,128px)}
+.head{display:flex;align-items:baseline;gap:16px;margin-bottom:clamp(28px,4vw,44px);border-bottom:1px solid var(--ink);padding-bottom:16px}
+.head .n{font-size:14px;font-weight:400}
+.head h2{font-size:clamp(32px,6vw,44px)}
+.lead{margin-bottom:clamp(28px,4vw,40px);max-width:60ch;font-size:17px}
+.tiles{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:640px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
+@media(min-width:960px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.tile{background:var(--soft);border-radius:18px;padding:26px 24px 28px;display:flex;flex-direction:column;gap:6px}
+.trow{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.hrs{font-size:13px;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.tile .tt{font:500 19px/1.3 Poppins,sans-serif;font-style:normal}
+.tile .key{font-size:18px;font-weight:400;line-height:1.4;margin-top:4px}
+.tile .key2{font-size:15px;font-weight:400}
+.tile .sm{font-size:14px;color:var(--mute);margin-top:6px}
+.io{margin:8px 0 0;display:grid}
+.io div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+.io div:first-child{border-top:0;padding-top:2px}
+.io dt{font-size:16px;font-weight:400}
+.io dd{margin:0;font-size:16px;font-weight:500;white-space:nowrap}
+.btn{font:400 14px Poppins,sans-serif;color:var(--ink);background:transparent;border:1px solid var(--ink);border-radius:999px;padding:10px 18px;min-height:44px;cursor:pointer;margin-top:16px;display:inline-flex;align-items:center;gap:8px;text-decoration:none;align-self:flex-start}
+.btn:hover{background:var(--chip);color:var(--chipink)}
+.btn .ico{width:16px;height:16px;margin:0}
+</style>
+<section class="wrap sec" id="essencial">
+  <div class="head"><span class="n">01</span><h2><span class="pt">O Essencial</span><span class="en">The Essentials</span><span class="es">Lo esencial</span></h2></div>
+  <div class="tiles">
+    <div class="tile">
+      <div class="trow"><svg class="ico"><use href="#i-pin"/></svg></div>
+      <h3 class="tt"><span class="pt">Endereço</span><span class="en">Address</span><span class="es">Dirección</span></h3>
+      <p class="key">Rua Chilon, 184, Itaim Bibi</p>
+      <p class="sm">Torre Hype · <span class="pt">Apto</span><span class="en">Apt</span><span class="es">Apto.</span> 2909</p>
+      <a class="btn" href="https://maps.app.goo.gl/SYi9bnuQuvvvVJZE9"><span class="pt">Abrir no mapa</span><span class="en">Open in Maps</span><span class="es">Abrir en el mapa</span><svg class="ico"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="tile">
+      <div class="trow"><svg class="ico"><use href="#i-wifi"/></svg></div>
+      <h3 class="tt">Wi-fi</h3>
+      <p class="key"><span class="pt">Rede</span><span class="en">Network</span><span class="es">Red</span> 2909H</p>
+      <p class="sm"><span class="pt">A senha está no cartão de boas-vindas, na mesa do apartamento.</span><span class="en">The password is on the welcome card, on the apartment table.</span><span class="es">La contraseña está en la tarjeta de bienvenida, en la mesa del apartamento.</span></p>
+    </div>
+    <div class="tile">
+      <div class="trow"><svg class="ico"><use href="#i-clock"/></svg></div>
+      <h3 class="tt"><span class="pt">Entrada e saída</span><span class="en">Check-in and check-out</span><span class="es">Check-in y check-out</span></h3>
+      <dl class="io">
+        <div><dt>Check-in</dt><dd><span class="pt">a partir das 15h</span><span class="en">from 3pm</span><span class="es">desde las 15 h</span></dd></div>
+        <div><dt>Check-out</dt><dd><span class="pt">até 10h30</span><span class="en">by 10:30am</span><span class="es">hasta las 10:30</span></dd></div>
+      </dl>
+    </div>
+    <div class="tile">
+      <div class="trow"><svg class="ico"><use href="#i-chat"/></svg></div>
+      <h3 class="tt"><span class="pt">Anfitrião</span><span class="en">Host</span><span class="es">Anfitrión</span></h3>
+      <p class="key"><span class="pt">Mensagem pelo Airbnb</span><span class="en">Message on Airbnb</span><span class="es">Mensaje por Airbnb</span></p>
+      <p class="sm"><span class="pt">Sobre o apartamento, wi-fi, equipamentos e qualquer dúvida da estadia.</span><span class="en">About the apartment, wi-fi, appliances and any question during your stay.</span><span class="es">Sobre el apartamento, wifi, equipos y cualquier duda de la estadía.</span></p>
+    </div>
+    <div class="tile">
+      <div class="trow"><svg class="ico"><use href="#i-bell"/></svg><span class="hrs"><span class="pt">8h às 22h</span><span class="en">8am to 10pm</span><span class="es">8 a 22 h</span></span></div>
+      <h3 class="tt"><span class="pt">Concierge do prédio</span><span class="en">Building concierge</span><span class="es">Conserjería del edificio</span></h3>
+      <p class="key"><span class="pt">Ramal</span><span class="en">Ext.</span><span class="es">Ext.</span> 95</p>
+      <p class="key2">WhatsApp <a class="nw" href="https://wa.me/5511939501061">(11) 93950-1061</a></p>
+      <p class="sm"><span class="pt">Informações gerais e reservas (sauna, coworking).</span><span class="en">General information and bookings (sauna, coworking).</span><span class="es">Información general y reservas (sauna, coworking).</span></p>
+    </div>
+    <div class="tile">
+      <div class="trow"><svg class="ico"><use href="#i-door"/></svg><span class="hrs">24h</span></div>
+      <h3 class="tt"><span class="pt">Portaria</span><span class="en">Front desk</span><span class="es">Portería</span></h3>
+      <p class="key"><span class="pt">Ramal</span><span class="en">Ext.</span><span class="es">Ext.</span> 94</p>
+      <p class="sm"><span class="pt">Entregas, portaria e garagem.</span><span class="en">Deliveries, entrance and garage.</span><span class="es">Entregas, portería y garaje.</span></p>
+    </div>
+  </div>
+</section>
+
+<style>
+.feat{display:grid;gap:36px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.feat{grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 56px}}
+.ft{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;align-items:start}
+.ft .ic{width:44px;height:44px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center}
+.ft .ico{width:22px;height:22px}
+.ft h3{font:500 18px/1.35 Poppins,sans-serif;font-style:normal;margin:9px 0 8px}
+.ft p{font-size:15px}
+.ft p+p{margin-top:8px}
+.rules{margin-top:clamp(48px,7vw,72px);display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.rules{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px}}
+.box{background:var(--soft);border-radius:18px;padding:28px 26px 30px}
+.box h3{font-size:26px;margin-bottom:14px}
+.box>p{font-size:15px;margin-bottom:18px}
+.chk{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.chk li{padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
+.chk li:last-child{border-bottom:0;padding-bottom:0}
+.sos{list-style:none;margin:0;padding:0}
+.sos li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
+.sos li:last-child{border-bottom:0}
+.sos a{font-weight:500;white-space:nowrap;display:inline-flex;align-items:center;gap:6px;min-height:32px}
+.sos .ico{width:16px;height:16px}
+</style>
+<section class="wrap sec" id="apartamento">
+  <div class="head"><span class="n">02</span><h2><span class="pt">Como funciona o apartamento</span><span class="en">How the apartment works</span><span class="es">Cómo funciona el apartamento</span></h2></div>
+  <div class="feat">
+    <div class="ft"><span class="ic"><svg class="ico"><use href="#i-curtain"/></svg></span><div>
+      <h3><span class="pt">Cortinas</span><span class="en">Curtains</span><span class="es">Cortinas</span></h3>
+      <p class="pt">São elétricas. Para abrir ou fechar, puxe a cortina de leve e devagar: o motor ativa e termina o movimento sozinho. Não force nem puxe rápido. O motor é sensível e pode danificar.</p>
+      <p class="en">They're electric. To open or close, give the curtain a gentle, slow pull: the motor kicks in and finishes the movement on its own. Don't force it or pull fast. The motor is sensitive and can be damaged.</p><p class="es">Son eléctricas. Para abrir o cerrar, tira de la cortina suave y despacio: el motor se activa y termina el movimiento solo. No la fuerces ni tires rápido. El motor es sensible y puede dañarse.</p></div></div>
+    <div class="ft"><span class="ic"><svg class="ico"><use href="#i-balcony"/></svg></span><div>
+      <h3><span class="pt">Portas da varanda e insetos</span><span class="en">Balcony doors and insects</span><span class="es">Puertas del balcón e insectos</span></h3>
+      <p class="pt"><b>Durante o dia:</b> vale a pena abrir as portas da varanda para apreciar a vista.</p><p class="pt"><b>Ao sair e à noite:</b> mantenha as portas fechadas. Além da chuva de vento, a luz acesa com a porta aberta atrai insetos.</p>
+      <p class="en"><b>During the day:</b> open the balcony doors and enjoy the view.</p><p class="es"><b>Durante el día:</b> vale la pena abrir las puertas del balcón para disfrutar la vista.</p><p class="en"><b>When you go out and at night:</b> keep the doors closed. Besides wind-driven rain, lights on with the door open attract insects.</p><p class="es"><b>Al salir y de noche:</b> mantén las puertas cerradas. Además de la lluvia con viento, la luz encendida con la puerta abierta atrae insectos.</p></div></div>
+    <div class="ft"><span class="ic"><svg class="ico"><use href="#i-rain"/></svg></span><div>
+      <h3><span class="pt">Teto de vidro</span><span class="en">Glass roof</span><span class="es">Techo de vidrio</span></h3>
+      <p class="pt">O lounge de cima tem teto de vidro. Quando chove forte, dá pra ouvir a água batendo no vidro: é o som normal da chuva, nada com que se preocupar. Se quiser silêncio à noite, feche a porta do quarto.</p>
+      <p class="en">The upstairs lounge has a glass roof. In heavy rain you can hear the water on the glass: it's just the rain, nothing to worry about. For quiet at night, close the bedroom door.</p><p class="es">El lounge de arriba tiene techo de vidrio. Cuando llueve fuerte se escucha el agua sobre el vidrio: es solo la lluvia, nada de qué preocuparse. Si quieres silencio de noche, cierra la puerta del dormitorio.</p></div></div>
+    <div class="ft"><span class="ic"><svg class="ico"><use href="#i-lock"/></svg></span><div>
+      <h3><span class="pt">Armários trancados</span><span class="en">Locked cabinets</span><span class="es">Armarios cerrados con llave</span></h3>
+      <p class="pt">Alguns armários ficam trancados. Todo o resto do apartamento é seu, e tem espaço livre no closet e nas gavetas do quarto. As etiquetas mostram onde está cada coisa.</p>
+      <p class="en">Some cabinets stay locked. The rest of the apartment is yours, with free space in the closet and the bedroom drawers. Labels show where everything is.</p><p class="es">Algunos armarios están cerrados con llave. El resto del apartamento es tuyo, con espacio libre en el clóset y en los cajones del dormitorio. Las etiquetas muestran dónde está cada cosa.</p></div></div>
+    <div class="ft"><span class="ic"><svg class="ico"><use href="#i-tv"/></svg></span><div>
+      <h3>Smart TV</h3>
+      <p class="pt">Acesse os aplicativos com sua própria conta e lembre de sair ao final.</p>
+      <p class="en">Sign in to the apps with your own accounts and remember to sign out at the end.</p><p class="es">Inicia sesión en las apps con tu propia cuenta y recuerda cerrarla al final.</p></div></div>
+    <div class="ft"><span class="ic"><svg class="ico"><use href="#i-wash"/></svg></span><div>
+      <h3><span class="pt">Máquina de lavar roupa</span><span class="en">Washing machine</span><span class="es">Lavadora</span></h3>
+      <p class="pt">No balcão do andar de cima.</p>
+      <p class="en">In the counter unit upstairs.</p><p class="es">En el mueble del piso de arriba.</p></div></div>
+    <div class="ft"><span class="ic"><svg class="ico"><use href="#i-trash"/></svg></span><div>
+      <h3><span class="pt">Lixo</span><span class="en">Trash</span><span class="es">Basura</span></h3>
+      <p class="pt">Os sacos ficam na gaveta do armário embaixo da pia. A lixeira do prédio é neste mesmo andar: ao sair do apto vire à esquerda, fica atrás da portinha.</p>
+      <p class="en">Bags are in the drawer of the cabinet under the sink. The building's trash room is on this same floor: leaving the apartment, turn left, it's behind the small door.</p><p class="es">Las bolsas están en el cajón del mueble debajo del fregadero. El cuarto de basura del edificio está en este mismo piso: al salir del apartamento gira a la izquierda, está detrás de la puertita.</p></div></div>
+    <div class="ft"><span class="ic"><svg class="ico"><use href="#i-snow"/></svg></span><div>
+      <h3><span class="pt">Ar-condicionado</span><span class="en">Air conditioning</span><span class="es">Aire acondicionado</span></h3>
+      <p class="pt">Um aparelho em cada andar, com controle próprio. Com o ar ligado, mantenha as janelas fechadas.</p>
+      <p class="en">One unit on each floor, each with its own remote. With the AC on, keep the windows closed.</p><p class="es">Un equipo en cada piso, con control propio. Con el aire encendido, mantén las ventanas cerradas.</p></div></div>
+  </div>
+  <div class="rules">
+    <div class="box">
+      <h3><span class="pt">Regras da casa</span><span class="en">House rules</span><span class="es">Reglas de la casa</span></h3>
+      <p class="pt">Por favor, trate o apartamento com carinho. Evite mover móveis, mantenha tudo limpo e informe qualquer dano, caso aconteça. Ninguém é perfeito, mas a gentileza é sempre bem-vinda.</p>
+      <p class="en">Please treat the apartment with care. Avoid moving furniture, keep things tidy and let us know about any damage if it happens. Nobody's perfect, but kindness is always welcome.</p><p class="es">Por favor, cuida el apartamento con cariño. Evita mover los muebles, mantén todo limpio e infórmanos de cualquier daño, si ocurre. Nadie es perfecto, pero la amabilidad siempre es bienvenida.</p>
+      <ul class="chk pt"><li>Sem festas ou eventos.</li><li>Sem fumar.</li><li>Máximo de 4 hóspedes.</li><li>Portas da varanda fechadas à noite e ao sair.</li></ul>
+      <ul class="chk en"><li>No parties or events.</li><li>No smoking.</li><li>Maximum 4 guests.</li><li>Balcony doors closed at night and when you go out.</li></ul><ul class="chk es"><li>Sin fiestas ni eventos.</li><li>Prohibido fumar.</li><li>Máximo 4 huéspedes.</li><li>Puertas del balcón cerradas de noche y al salir.</li></ul>
+    </div>
+    <div class="box">
+      <h3><span class="pt">Emergência</span><span class="en">Emergency</span><span class="es">Emergencia</span></h3>
+      <ul class="sos">
+        <li><span><span class="pt">SAMU (ambulância)</span><span class="en">SAMU (ambulance)</span><span class="es">SAMU (ambulancia)</span></span><a href="tel:192"><svg class="ico"><use href="#i-phone"/></svg>192</a></li>
+        <li><span><span class="pt">Bombeiros</span><span class="en">Fire department</span><span class="es">Bomberos</span></span><a href="tel:193"><svg class="ico"><use href="#i-phone"/></svg>193</a></li>
+        <li><span><span class="pt">Polícia</span><span class="en">Police</span><span class="es">Policía</span></span><a href="tel:190"><svg class="ico"><use href="#i-phone"/></svg>190</a></li>
+        <li><span><span class="pt">Portaria (interfone)</span><span class="en">Front desk (intercom)</span><span class="es">Portería (intercomunicador)</span></span><b class="nw"><span class="pt">ramal</span><span class="en">ext.</span><span class="es">ext.</span> 94</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.amen{display:grid;gap:0;grid-template-columns:minmax(0,1fr);max-width:900px}
+.am{display:grid;gap:18px;grid-template-columns:minmax(0,1fr);padding-block:28px;border-top:1px solid var(--line)}
+.am:first-child{border-top:0;padding-top:0}
+.am img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:14px}
+.am h3{font:500 17px/1.35 Poppins,sans-serif;font-style:normal}
+.am .h{font-size:14px;color:var(--mute);margin:4px 0 10px;display:flex;align-items:center;gap:6px}
+.am .h .ico{width:15px;height:15px}
+.am p{font-size:15px}
+@media(min-width:640px){.am{grid-template-columns:260px minmax(0,1fr);gap:32px;align-items:center;padding-block:32px}.am img{aspect-ratio:3/2}}
+.quick{display:grid;gap:16px;grid-template-columns:minmax(0,1fr);margin-top:clamp(40px,6vw,64px)}
+@media(min-width:640px){.quick{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
+.q{background:var(--soft);border-radius:18px;padding:24px;display:grid;grid-template-columns:26px minmax(0,1fr);gap:16px;align-items:start}
+.q h3{font:500 16px/1.35 Poppins,sans-serif;font-style:normal;margin:1px 0 6px}
+.q p{font-size:15px}
+</style>
+<section class="wrap sec" id="predio">
+  <div class="head"><span class="n">03</span><h2><span class="pt">Como funciona o prédio</span><span class="en">How the building works</span><span class="es">Cómo funciona el edificio</span></h2></div>
+  <p class="lead pt">Como hóspede, você tem acesso à área de lazer do Condomínio VN Millennium, Torre Hype.</p>
+  <p class="lead en">As a guest, you have access to the leisure area of the VN Millennium Condominium, Torre Hype.</p><p class="lead es">Como huésped, tienes acceso al área de ocio del Condominio VN Millennium, Torre Hype.</p>
+  <div class="amen">
+    <div class="am"><img src="img/academia.webp" alt="Academia" width="760" height="507" loading="lazy"><div>
+      <h3><span class="pt">Academia</span><span class="en">Gym</span><span class="es">Gimnasio</span></h3><p class="h"><svg class="ico"><use href="#i-clock"/></svg><span class="pt">24h, todos os dias</span><span class="en">24h, every day</span><span class="es">24 h, todos los días</span></p></div></div>
+    <div class="am"><img src="img/piscina.webp" alt="Piscina externa" width="760" height="534" loading="lazy"><div>
+      <h3><span class="pt">Piscinas (externa e de raia)</span><span class="en">Pools (outdoor and lap pool)</span><span class="es">Piscinas (exterior y de nado)</span></h3><p class="h"><svg class="ico"><use href="#i-clock"/></svg><span class="pt">8h às 22h, todos os dias</span><span class="en">8am to 10pm, every day</span><span class="es">8 a 22 h, todos los días</span></p>
+      <p class="pt">Não é permitido vidro, porcelana nem alimentos. Leve a toalha de piscina daqui do apartamento.</p>
+      <p class="en">No glass, porcelain or food. Take the pool towel from the apartment.</p><p class="es">No se permite vidrio, porcelana ni alimentos. Lleva la toalla de piscina del apartamento.</p></div></div>
+    <div class="am"><img src="img/sauna.webp" alt="Sauna e jacuzzi" width="760" height="507" loading="lazy"><div>
+      <h3><span class="pt">Sauna e Jacuzzi</span><span class="en">Sauna and jacuzzi</span><span class="es">Sauna y jacuzzi</span></h3><p class="h"><svg class="ico"><use href="#i-clock"/></svg><span class="pt">8h às 22h, todos os dias</span><span class="en">8am to 10pm, every day</span><span class="es">8 a 22 h, todos los días</span></p>
+      <p class="pt">Reserve com o concierge (ramal 95) com pelo menos 30 minutos de antecedência. Quanto antes, melhor para garantir disponibilidade.</p>
+      <p class="en">Book with the concierge (ext. 95) at least 30 minutes ahead. The earlier you book, the better your chance of a slot.</p><p class="es">Reserva con la conserjería (ext. 95) con al menos 30 minutos de anticipación. Cuanto antes, más fácil conseguir horario.</p></div></div>
+    <div class="am"><img src="img/coworking.webp" alt="Coworking" width="760" height="507" loading="lazy"><div>
+      <h3>Coworking</h3><p class="h"><svg class="ico"><use href="#i-clock"/></svg><span class="pt">24h, todos os dias</span><span class="en">24h, every day</span><span class="es">24 h, todos los días</span></p>
+      <p class="pt">A cabine do silêncio precisa ser reservada com o concierge (ramal 95), que atende das 8h às 22h.</p>
+      <p class="en">The quiet booth must be booked with the concierge (ext. 95), available 8am to 10pm.</p><p class="es">La cabina de silencio debe reservarse con la conserjería (ext. 95), que atiende de 8 a 22 h.</p></div></div>
+    <div class="am"><img src="img/squash.webp" alt="Quadra de squash" width="760" height="507" loading="lazy"><div>
+      <h3><span class="pt">Quadra de Squash</span><span class="en">Squash court</span><span class="es">Cancha de squash</span></h3><p class="h"><svg class="ico"><use href="#i-clock"/></svg><span class="pt">8h às 22h, todos os dias</span><span class="en">8am to 10pm, every day</span><span class="es">8 a 22 h, todos los días</span></p>
+      <p class="pt">Informações e reservas com o concierge (ramal 95).</p>
+      <p class="en">Information and bookings with the concierge (ext. 95).</p><p class="es">Información y reservas con la conserjería (ext. 95).</p></div></div>
+    <div class="am"><img src="img/cafe.webp" alt="Buffet do café da manhã" width="760" height="570" loading="lazy"><div>
+      <h3><span class="pt">Café da Manhã Hype</span><span class="en">Hype breakfast</span><span class="es">Desayuno Hype</span></h3><p class="h"><svg class="ico"><use href="#i-clock"/></svg><span class="pt">7h às 10h30, todos os dias</span><span class="en">7am to 10:30am, every day</span><span class="es">7 a 10:30 h, todos los días</span></p>
+      <p class="pt">No Salão de Festas do Hype, ao lado do concierge, no hall principal. Buffet por R$ 69,90, com opção à la carte. Paga direto no local. Cardápio e pacotes em <a href="https://hypecafe.com.br">hypecafe.com.br</a>.</p>
+      <p class="en">In the Hype party room, next to the concierge, in the main lobby. Buffet R$ 69.90, with an à la carte option. Pay on site. Menu and packages at <a href="https://hypecafe.com.br">hypecafe.com.br</a>.</p><p class="es">En el salón de fiestas del Hype, al lado de la conserjería, en el hall principal. Buffet por R$ 69,90, con opción a la carta. Se paga en el lugar. Menú y paquetes en <a href="https://hypecafe.com.br">hypecafe.com.br</a>.</p>
+      <button class="btn fly" type="button" data-f="img/flyer_cafe.webp"><span class="pt">Ver flyer do café</span><span class="en">See the breakfast flyer</span><span class="es">Ver el flyer del desayuno</span></button></div></div>
+    <div class="am"><img src="img/lavanderia.webp" alt="Lavanderia" width="760" height="507" loading="lazy"><div>
+      <h3><span class="pt">Lavanderia</span><span class="en">Laundry</span><span class="es">Lavandería</span></h3><p class="h"><span class="pt">Autosserviço LavPop, pago pelo app</span><span class="en">LavPop self-service, paid in the app</span><span class="es">Autoservicio LavPop, se paga en la app</span></p>
+      <p class="pt">Instale o app LavPop, faça o seu cadastro e cadastre a lavanderia pelo QR code do local. Não deixe roupa na máquina após o ciclo, e limpe ao terminar.</p>
+      <p class="en">Install the LavPop app, sign up, and add the laundry with the QR code on site. Don't leave clothes in the machine after the cycle, and clean up when you're done.</p><p class="es">Instala la app LavPop, regístrate y agrega la lavandería con el código QR del lugar. No dejes ropa en la máquina después del ciclo y límpiala al terminar.</p>
+      <button class="btn fly" type="button" data-f="img/flyer_lavanderia.webp"><span class="pt">Ver passo a passo</span><span class="en">See the steps (in Portuguese)</span><span class="es">Ver el paso a paso (en portugués)</span></button></div></div>
+  </div>
+  <div class="quick">
+    <div class="q"><svg class="ico"><use href="#i-cart"/></svg><div><h3><span class="pt">Mercadinho</span><span class="en">Mini market</span><span class="es">Minimercado</span></h3><p class="pt">24h, todos os dias. Subsolo da garagem, andar -2. Self-checkout, pagamento só pela maquininha de cartão.</p><p class="en">24h, every day. Garage basement, level -2. Self-checkout, card machine only.</p><p class="es">24 h, todos los días. Subsuelo del garaje, nivel -2. Autoservicio, pago solo con tarjeta.</p></div></div>
+    <div class="q"><svg class="ico"><use href="#i-box"/></svg><div><h3>Delivery</h3><p class="pt">Os pedidos chegam na portaria, eles interfonam, mas também monitore no app.</p><p class="en">Orders arrive at the front desk and they call on the intercom, but keep an eye on the app too.</p><p class="es">Los pedidos llegan a la portería y te avisan por el intercomunicador, pero revisa también la app.</p></div></div>
+    <div class="q"><svg class="ico"><use href="#i-user"/></svg><div><h3><span class="pt">Visitantes</span><span class="en">Visitors</span><span class="es">Visitas</span></h3><p class="pt">São anunciados pelo interfone e precisam apresentar documento com foto na portaria. Só entram se estiverem cadastrados e não podem ir à piscina.</p><p class="en">Announced by intercom; they must show photo ID at the front desk. They can only come in if registered, and they can't use the pool.</p><p class="es">Se anuncian por el intercomunicador y deben mostrar un documento con foto en la portería. Solo entran si están registradas y no pueden usar la piscina.</p></div></div>
+    <div class="q"><svg class="ico"><use href="#i-moon"/></svg><div><h3><span class="pt">Silêncio</span><span class="en">Quiet hours</span><span class="es">Silencio</span></h3><p class="pt">O prédio é residencial. Entre 22h e 8h, atenção especial com som e com conversa nas varandas.</p><p class="en">This is a residential building. Between 10pm and 8am, please keep music and balcony conversations down.</p><p class="es">El edificio es residencial. Entre las 22 y las 8 h, cuida especialmente el volumen de la música y las conversaciones en el balcón.</p></div></div>
+  </div>
+</section>
+
+<style>
+.picks{display:grid;gap:48px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.picks{grid-template-columns:repeat(3,minmax(0,1fr));gap:48px}}
+.picks h3{font-size:26px;margin-bottom:12px}
+.pl{list-style:none;margin:0;padding:0}
+.pl li{border-top:1px solid var(--line)}
+.pl li:last-child{border-bottom:1px solid var(--line)}
+.pl a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;text-decoration:none;min-height:64px}
+.pl a:hover .nm{text-decoration:underline}
+.nm{display:block;font-weight:400;font-size:16px;line-height:1.35}
+.ty{display:block;font-size:14px;color:var(--mute);margin-top:3px}
+.pl .ico{width:18px;height:18px;color:var(--mute)}
+</style>
+<section class="wrap sec" id="regiao">
+  <div class="head"><span class="n">04</span><h2><span class="pt">A região</span><span class="en">The neighbourhood</span><span class="es">El barrio</span></h2></div>
+  <p class="lead pt">Estamos na Vila Olímpia/Itaim Bibi, a uma quadra da Faria Lima, então praticamente tudo está a pé. Aqui está a nossa seleção para você:</p>
+  <p class="lead en">We're in Vila Olímpia/Itaim Bibi, one block from Faria Lima, so almost everything is walkable. Here are our picks for you:</p><p class="lead es">Estamos en Vila Olímpia/Itaim Bibi, a una cuadra de la avenida Faria Lima, así que casi todo queda a pie. Esta es nuestra selección para ti:</p>
+  <div class="picks" id="picks"></div>
+</section>
+
+<style>
+.out{display:grid;gap:48px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.out{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}}
+.out h3{font-size:26px;margin-bottom:12px}
+.steps{list-style:none;counter-reset:s;margin:0;padding:0}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s);width:32px;height:32px;border-radius:50%;border:1px solid var(--ink);display:grid;place-items:center;font-size:14px;font-weight:400}
+.air{list-style:none;margin:0;padding:0}
+.air li{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.thanks{margin-top:clamp(64px,9vw,96px);padding-top:clamp(40px,6vw,56px);border-top:1px solid var(--ink)}
+.thanks p{max-width:52ch;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:clamp(22px,4vw,28px);line-height:1.35}
+footer{padding-block:48px 56px;font-size:13px;color:var(--mute)}
+</style>
+<section class="wrap sec" id="saida">
+  <div class="head"><span class="n">05</span><h2><span class="pt">Antes de ir</span><span class="en">Before you leave</span><span class="es">Antes de irte</span></h2></div>
+  <div class="out">
+    <div>
+      <h3><span class="pt">Check-out até as 10h30</span><span class="en">Check-out by 10:30am</span><span class="es">Check-out hasta las 10:30</span></h3>
+      <p class="pt mute" style="margin-bottom:4px">É simples:</p><p class="en mute" style="margin-bottom:4px">It's simple:</p><p class="es mute" style="margin-bottom:4px">Es simple:</p>
+      <ol class="steps pt"><li>Deixe a louça lavada ou na pia</li><li>Feche as janelas e apague as luzes</li><li>Saia das suas contas na TV</li><li>Feche a porta, ela tranca sozinha</li></ol>
+      <ol class="steps en"><li>Leave the dishes washed or in the sink</li><li>Close the windows and turn off the lights</li><li>Sign out of your accounts on the TV</li><li>Close the door, it locks by itself</li></ol><ol class="steps es"><li>Deja la vajilla lavada o en el fregadero</li><li>Cierra las ventanas y apaga las luces</li><li>Cierra sesión en tus cuentas de la TV</li><li>Cierra la puerta, se traba sola</li></ol>
+    </div>
+    <div>
+      <h3><span class="pt">Aeroportos</span><span class="en">Airports</span><span class="es">Aeropuertos</span></h3>
+      <ul class="air">
+        <li><span>Congonhas</span><b class="nw">~30 min*</b></li>
+        <li><span>Guarulhos</span><b class="nw">~75 min*</b></li>
+      </ul>
+      <p class="mute pt" style="font-size:14px;margin-top:12px">* varia bastante com o trânsito. Na Faria Lima, em horário de pico, conte sempre com mais tempo.</p>
+      <p class="mute en" style="font-size:14px;margin-top:12px">* varies a lot with traffic. On Faria Lima at rush hour, always allow extra time.</p><p class="mute es" style="font-size:14px;margin-top:12px">* varía mucho según el tráfico. En la Faria Lima, en hora pico, calcula siempre más tiempo.</p>
+    </div>
+  </div>
+  <div class="thanks">
+    <p class="pt">Foi um prazer receber você. Se puder deixar uma avaliação, ajuda muito a gente. Se voltar a São Paulo, a porta está aberta!</p>
+    <p class="en">It was a pleasure hosting you. If you can leave a review, it really helps us. If you come back to São Paulo, the door is open!</p><p class="es">Fue un placer recibirte. Si puedes dejar una reseña, nos ayuda mucho. Si vuelves a São Paulo, ¡la puerta está abierta!</p>
+  </div>
+</section>
+<footer class="wrap"><span class="pt">Dúvidas durante a estadia: mensagem pelo Airbnb.</span><span class="en">Questions during your stay: message us on Airbnb.</span><span class="es">Dudas durante la estadía: mensaje por Airbnb.</span></footer>
+
+<style>
+.lb{position:fixed;inset:0;z-index:50;background:rgba(10,10,10,.9);display:grid;place-items:center;padding:60px 14px 20px}
+.lb[hidden]{display:none}
+.lb img{max-height:calc(100svh - 90px);width:auto;max-width:100%;border-radius:6px;background:#fff}
+.lbx{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:1px solid #fff;background:rgba(0,0,0,.4);color:#fff;font:300 26px/1 Poppins,sans-serif;cursor:pointer}
+</style>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Flyer">
+  <button class="lbx" type="button" id="lb-close" aria-label="Fechar / Close">×</button>
+  <img id="lb-img" alt="">
+</div>
+
+<script>
+{
+  const picks = [
+    {pt:'Úteis', en:'Essentials', es:'Útiles', items:[
+      {n:'Carrefour Express', pt:'Mercado', en:'Grocery store', es:'Supermercado', w:4, url:'https://maps.app.goo.gl/WtruVPZPsE1DFXGL6'},
+      {n:'Drogaria São Paulo', pt:'Farmácia', en:'Pharmacy', es:'Farmacia', w:3, q:'Drogaria São Paulo Itaim Bibi Rua Chilon'},
+      {n:'Arena Hair', pt:'Salão de beleza · agende online', en:'Beauty salon · book online', es:'Salón de belleza · reserva online', w:3, url:'https://agende.online/arena-hair/info'}
+    ]},
+    {pt:'Onde comer e beber', en:'Eat and drink', es:'Dónde comer y beber', items:[
+      {n:'Benvenuto Al Tavolo', pt:'Italiano', en:'Italian', es:'Italiano', w:1, q:'Benvenuto Al Tavolo Itaim Bibi'},
+      {n:'Manteigaria Portuguesa', pt:'Café e restaurante', en:'Café and restaurant', es:'Cafetería y restaurante', w:4, url:'https://maps.app.goo.gl/TLKxC9Ce7AH7FUox9'},
+      {n:'Doryo Sushi', pt:'Japonês', en:'Japanese', es:'Japonés', w:8, q:'Doryo Sushi Itaim Bibi'}
+    ]},
+    {pt:'Por perto', en:'Nearby', es:'Cerca', items:[
+      {n:'Shopping Vila Olímpia', pt:'Shopping', en:'Mall', es:'Centro comercial', w:9, q:'Shopping Vila Olímpia'},
+      {n:'Shopping JK Iguatemi', pt:'Shopping', en:'Mall', es:'Centro comercial', w:13, q:'Shopping JK Iguatemi'},
+      {n:'Parque do Povo', pt:'Parque', en:'Park', es:'Parque', w:15, q:'Parque do Povo São Paulo'},
+      {n:'Parque Ibirapuera', pt:'Parque', en:'Park', es:'Parque', car:15, q:'Parque Ibirapuera'}
+    ]}
+  ];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const tri = (pt, en, es) => `<span class="pt">${esc(pt)}</span><span class="en">${esc(en)}</span><span class="es">${esc(es)}</span>`;
+  const href = it => it.url || 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(it.q + ', São Paulo');
+  const time = it => it.car ? tri(`~${it.car} min de carro`, `~${it.car} min by car`, `~${it.car} min en auto`) : tri(`${it.w} min a pé`, `${it.w} min walk`, `${it.w} min a pie`);
+  document.getElementById('picks').innerHTML = picks.map(g => `
+    <div><h3>${tri(g.pt, g.en, g.es)}</h3><ul class="pl">${g.items.map(it => `
+      <li><a href="${esc(href(it))}"><span><span class="nm">${esc(it.n)}</span><span class="ty">${tri(it.pt, it.en, it.es)} · <span class="nw">${time(it)}</span></span></span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>`).join('')}
+    </ul></div>`).join('');
+
+  const root = document.documentElement;
+  const btns = document.querySelectorAll('.lang button');
+  const setLang = l => {
+    root.lang = l;
+    btns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.l === l)));
+    document.title = l === 'en' ? 'Guest Guide | 2909H VN Millennium Condominium' : l === 'es' ? 'Guía del Huésped | 2909H Condominio VN Millennium' : 'Guia do Hóspede | 2909H Condomínio VN Millennium';
+    try { localStorage.setItem('guia2909-lang', l); } catch (e) {}
+  };
+  const fromBrowser = () => { const n = (navigator.language || 'pt').toLowerCase(); return n.startsWith('pt') ? 'pt' : n.startsWith('es') ? 'es' : 'en'; };
+  const ok = ['pt', 'en', 'es'];
+  let start = 'pt';
+  try {
+    const saved = localStorage.getItem('guia2909-lang');
+    start = ok.includes(saved) ? saved : fromBrowser();
+  } catch (e) { start = fromBrowser(); }
+  setLang(start);
+  btns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.l)));
+
+  const arrive = document.getElementById('arrive');
+  const openArrive = () => { arrive.open = true; };
+  document.querySelectorAll('[data-open]').forEach(a => a.addEventListener('click', openArrive));
+  if (location.hash === '#chegada') openArrive();
+  window.addEventListener('hashchange', () => { if (location.hash === '#chegada') openArrive(); });
+
+  const nav = document.getElementById('nav');
+  const links = [...nav.querySelectorAll('a')];
+  const secs = links.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  let current = '';
+  const mark = id => {
+    if (id === current) return;
+    current = id;
+    links.forEach(a => {
+      const on = a.getAttribute('href') === '#' + id;
+      a.classList.toggle('on', on);
+      if (on) nav.scrollTo({left: a.offsetLeft - nav.clientWidth / 2 + a.offsetWidth / 2, behavior: 'smooth'});
+    });
+  };
+  const spy = () => {
+    const y = window.scrollY + 110;
+    let id = '';
+    for (const s of secs) if (s.offsetTop <= y) id = s.id;
+    if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) id = secs[secs.length - 1].id;
+    mark(id);
+  };
+  let ticking = false;
+  window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { spy(); ticking = false; }); } }, {passive: true});
+  window.addEventListener('resize', spy);
+  spy();
+
+  const lb = document.getElementById('lb'), lbImg = document.getElementById('lb-img'), lbClose = document.getElementById('lb-close');
+  let lastBtn = null;
+  const closeLb = () => { lb.hidden = true; lbImg.removeAttribute('src'); document.body.style.overflow = ''; if (lastBtn) lastBtn.focus(); };
+  document.querySelectorAll('.fly').forEach(b => b.addEventListener('click', () => {
+    lastBtn = b; lbImg.src = b.dataset.f; lbImg.alt = b.textContent.trim();
+    lb.hidden = false; document.body.style.overflow = 'hidden'; lbClose.focus();
+  }));
+  lbClose.addEventListener('click', closeLb);
+  lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !lb.hidden) closeLb(); });
+}
+</script>
+</body>
+</html>
