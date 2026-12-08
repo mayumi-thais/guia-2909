@@ -416,6 +416,7 @@ img{max-width:100%;height:auto;display:block}
 .out{display:grid;gap:48px;grid-template-columns:minmax(0,1fr)}
 @media(min-width:760px){.out{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}}
 .out h3{font-size:26px;margin-bottom:12px}
+.hn{font:300 19px/1.4 Poppins,sans-serif;font-style:normal;margin-left:4px}
 .steps{list-style:none;counter-reset:s;margin:0;padding:0}
 .steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
 .steps li::before{content:counter(s);width:32px;height:32px;border-radius:50%;border:1px solid var(--ink);display:grid;place-items:center;font-size:14px;font-weight:400}
@@ -429,7 +430,7 @@ footer{padding-block:48px 56px;font-size:13px;color:var(--mute)}
   <div class="head"><span class="n">05</span><h2><span class="pt">Antes de ir</span><span class="en">Before you leave</span><span class="es">Antes de irte</span></h2></div>
   <div class="out">
     <div>
-      <h3><span class="pt">Check-out até as 10h30</span><span class="en">Check-out by 10:30am</span><span class="es">Check-out hasta las 10:30</span></h3>
+      <h3><span class="pt">Check-out <span class="hn">até as 10h30</span></span><span class="en">Check-out <span class="hn">by 10:30am</span></span><span class="es">Check-out <span class="hn">hasta las 10:30</span></span></h3>
       <p class="pt mute" style="margin-bottom:4px">É simples:</p><p class="en mute" style="margin-bottom:4px">It's simple:</p><p class="es mute" style="margin-bottom:4px">Es simple:</p>
       <ol class="steps pt"><li>Deixe a louça lavada ou na pia</li><li>Feche as janelas e apague as luzes</li><li>Saia das suas contas na TV</li><li>Feche a porta, ela tranca sozinha</li></ol>
       <ol class="steps en"><li>Leave the dishes washed or in the sink</li><li>Close the windows and turn off the lights</li><li>Sign out of your accounts on the TV</li><li>Close the door, it locks by itself</li></ol><ol class="steps es"><li>Deja la vajilla lavada o en el fregadero</li><li>Cierra las ventanas y apaga las luces</li><li>Cierra sesión en tus cuentas de la TV</li><li>Cierra la puerta, se traba sola</li></ol>
