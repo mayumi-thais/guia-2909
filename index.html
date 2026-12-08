@@ -116,6 +116,7 @@ img{max-width:100%;height:auto;display:block}
 .arrive summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 24px;min-height:72px}
 .arrive summary::-webkit-details-marker{display:none}
 .arrive summary h2{font-size:clamp(24px,5vw,30px)}
+.arrive summary .hn{white-space:nowrap;margin-left:0}
 .arrive summary small{display:block;font:300 14px/1.5 Poppins,sans-serif;color:var(--mute);margin-top:6px}
 .plus{flex:none;width:36px;height:36px;border-radius:50%;background:var(--chip);color:var(--chipink);display:grid;place-items:center;font:300 24px/1 Poppins,sans-serif;transition:transform .25s}
 .arrive[open] .plus{transform:rotate(45deg)}
@@ -140,7 +141,7 @@ img{max-width:100%;height:auto;display:block}
   <details class="arrive" id="arrive">
     <summary>
       <div>
-        <h2><span class="pt">Chegando? Veja como entrar</span><span class="en">Arriving? How to get in</span><span class="es">¿Llegando? Cómo entrar</span></h2>
+        <h2><span class="pt">Chegando? <span class="hn">Veja como entrar</span></span><span class="en">Arriving? <span class="hn">How to get in</span></span><span class="es">¿Llegando? <span class="hn">Cómo entrar</span></span></h2>
         <small><span class="pt">Envie seus dados até 48h antes · check-in a partir das 15h</span><span class="en">Send your details up to 48h before · check-in from 3pm</span><span class="es">Envía tus datos hasta 48 h antes · check-in desde las 15 h</span></small>
       </div>
       <span class="plus" aria-hidden="true">+</span>
