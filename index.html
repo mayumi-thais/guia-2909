@@ -131,8 +131,11 @@ img{max-width:100%;height:auto;display:block}
 .arr li{margin-bottom:4px}
 .a-foto{border-radius:12px;width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
 .a-fotos{display:grid;gap:18px}
-.a-fotos figure{margin:0}
-.a-fotos figcaption{font-size:12.5px;color:var(--mute);margin-top:8px}
+.fw{position:relative}
+.arw{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 1px 3px rgba(0,0,0,.55));pointer-events:none}
+.tag{position:absolute;bottom:5%;background:#fff;color:#111;font:500 11.5px/1.4 Poppins,sans-serif;padding:4px 10px;border-radius:999px;box-shadow:0 1px 4px rgba(0,0,0,.3);white-space:nowrap}
+.tl{left:3%}.tr{right:3%}
+@media(max-width:480px){.tag{font-size:10.5px;padding:3px 8px}}
 .lnk{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:6px 0 2px;min-height:36px;border:0;border-bottom:1px solid var(--ink);background:none;color:var(--ink);font:400 15px Poppins,sans-serif;cursor:pointer}
 .lnk .ico{width:15px;height:15px}
 .lnk:hover{opacity:.7}
@@ -170,13 +173,12 @@ img{max-width:100%;height:auto;display:block}
       <div class="a-ent">
         <h3 class="ih"><svg class="ico" aria-hidden="true"><use href="#i-door"/></svg><span class="pt">Entrada</span><span class="en">Getting in</span><span class="es">Entrada</span></h3>
         <p><a href="https://maps.app.goo.gl/SYi9bnuQuvvvVJZE9">Rua Chilon, 184, Itaim Bibi</a></p>
-        <p class="pt">Entrada de pedestres pelo <b>lado esquerdo da portaria</b> (foto). Apresente seu documento: o porteiro já vai estar com o seu nome pré-cadastrado.</p>
-        <p class="en">Pedestrian entrance on the <b>left side of the front desk</b> (photo). Show your ID: the doorman will already have your name pre-registered.</p><p class="es">Entrada peatonal por el <b>lado izquierdo de la portería</b> (foto). Muestra tu documento: el portero ya tendrá tu nombre registrado.</p>
+        <p class="pt">Entrada de pedestres pelo <b>lado esquerdo da portaria</b> (foto). Apresente seu documento: se você enviou os dados com antecedência, o porteiro já vai estar com o seu nome pré-cadastrado.</p>
+        <p class="en">Pedestrian entrance on the <b>left side of the front desk</b> (photo). Show your ID: if you sent your details in advance, the doorman will already have your name pre-registered.</p><p class="es">Entrada peatonal por el <b>lado izquierdo de la portería</b> (foto). Muestra tu documento: si enviaste tus datos con anticipación, el portero ya tendrá tu nombre registrado.</p>
       </div>
       <div class="a-fotos">
-        <figure><img class="a-foto" src="img/rua.webp" alt="Vista da Rua Chilon com a portaria do VN Millennium no centro, entrada de pedestres à esquerda e portão da garagem à direita" width="1140" height="760" loading="lazy">
-        <figcaption><span class="pt">Vista da rua: pedestres à esquerda da portaria, garagem à direita.</span><span class="en">From the street: pedestrians to the left of the front desk, garage to the right.</span><span class="es">Desde la calle: peatones a la izquierda de la portería, garaje a la derecha.</span></figcaption></figure>
-        <img class="a-foto" src="img/portaria.webp" alt="Portaria do Condomínio VN Millennium, entrada de pedestres à esquerda" width="760" height="507" loading="lazy">
+        <div class="fw"><img class="a-foto" src="img/rua.webp" alt="Vista da Rua Chilon com a portaria do VN Millennium no centro, entrada de pedestres à esquerda e portão da garagem à direita" width="1140" height="760" loading="lazy"><svg class="arw" viewBox="0 0 1140 760" aria-hidden="true"><path d="M120 668Q118 520 268 482" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/><polygon points="292,477 254,467 262,496" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><path d="M1030 668Q1032 520 882 482" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/><polygon points="858,477 896,467 888,496" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"/></svg><span class="tag tl"><span class="pt">Pedestres</span><span class="en">Pedestrians</span><span class="es">Peatones</span></span><span class="tag tr"><span class="pt">Garagem</span><span class="en">Garage</span><span class="es">Garaje</span></span></div>
+        <div class="fw"><img class="a-foto" src="img/portaria.webp" alt="Portaria do Condomínio VN Millennium, entrada de pedestres à esquerda" width="760" height="507" loading="lazy"><svg class="arw" viewBox="0 0 1600 1067" aria-hidden="true"><path d="M224 930Q236 730 392 690" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/><polygon points="419,684 371,679 378,708" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/></svg><span class="tag tl"><span class="pt">Entrada de pedestres</span><span class="en">Pedestrian entrance</span><span class="es">Entrada peatonal</span></span></div>
       </div>
       <div class="a-apt">
         <h3 class="ih"><svg class="ico" aria-hidden="true"><use href="#i-key"/></svg><span class="pt">Apartamento</span><span class="en">Apartment</span><span class="es">Apartamento</span></h3>
