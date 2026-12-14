@@ -129,7 +129,10 @@ img{max-width:100%;height:auto;display:block}
 .arr p+p{margin-top:10px}
 .arr ul{margin:10px 0 0;padding-left:20px}
 .arr li{margin-bottom:4px}
-.a-foto{border-radius:12px;width:100%;aspect-ratio:3/2;object-fit:cover}
+.a-foto{border-radius:12px;width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.a-fotos{display:grid;gap:18px}
+.a-fotos figure{margin:0}
+.a-fotos figcaption{font-size:12.5px;color:var(--mute);margin-top:8px}
 .lnk{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:6px 0 2px;min-height:36px;border:0;border-bottom:1px solid var(--ink);background:none;color:var(--ink);font:400 15px Poppins,sans-serif;cursor:pointer}
 .lnk .ico{width:15px;height:15px}
 .lnk:hover{opacity:.7}
@@ -140,7 +143,8 @@ img{max-width:100%;height:auto;display:block}
 .nh h3{margin:0;font:500 17px/1.4 Poppins,sans-serif;font-style:normal}
 .nico{width:30px;height:30px}
 .nlead{font-weight:400;font-size:14.5px;line-height:1.55;margin-bottom:18px}
-@media(min-width:760px){.arr{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:48px;row-gap:44px;padding:36px 32px 40px;grid-template-areas:"note note" "ent foto" "apt foto" "bag foto" "car foto";align-items:start}.a-note{grid-area:note}.a-ent{grid-area:ent}.a-foto{grid-area:foto;position:sticky;top:80px}.a-apt{grid-area:apt}.a-bag{grid-area:bag}.a-car{grid-area:car}}
+@media(min-width:760px){.arr{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:48px;row-gap:44px;padding:36px 32px 40px;grid-template-areas:"note note" "ent foto" "apt foto" "bag foto" "car foto";align-items:start}.a-note{grid-area:note}.a-ent{grid-area:ent}.a-fotos{grid-area:foto}.a-apt{grid-area:apt}.a-bag{grid-area:bag}.a-car{grid-area:car}}
+@media(min-width:760px) and (min-height:880px){.a-fotos{position:sticky;top:80px}}
 </style>
 <section class="wrap" id="chegada">
   <details class="arrive" id="arrive">
@@ -169,7 +173,11 @@ img{max-width:100%;height:auto;display:block}
         <p class="pt">Entrada de pedestres pelo <b>lado esquerdo da portaria</b> (foto). Apresente seu documento: o porteiro já vai estar com o seu nome pré-cadastrado.</p>
         <p class="en">Pedestrian entrance on the <b>left side of the front desk</b> (photo). Show your ID: the doorman will already have your name pre-registered.</p><p class="es">Entrada peatonal por el <b>lado izquierdo de la portería</b> (foto). Muestra tu documento: el portero ya tendrá tu nombre registrado.</p>
       </div>
-      <img class="a-foto" src="img/portaria.webp" alt="Portaria do Condomínio VN Millennium, entrada de pedestres à esquerda" width="760" height="507" loading="lazy">
+      <div class="a-fotos">
+        <figure><img class="a-foto" src="img/rua.webp" alt="Vista da Rua Chilon com a portaria do VN Millennium no centro, entrada de pedestres à esquerda e portão da garagem à direita" width="1140" height="760" loading="lazy">
+        <figcaption><span class="pt">Vista da rua: pedestres à esquerda da portaria, garagem à direita.</span><span class="en">From the street: pedestrians to the left of the front desk, garage to the right.</span><span class="es">Desde la calle: peatones a la izquierda de la portería, garaje a la derecha.</span></figcaption></figure>
+        <img class="a-foto" src="img/portaria.webp" alt="Portaria do Condomínio VN Millennium, entrada de pedestres à esquerda" width="760" height="507" loading="lazy">
+      </div>
       <div class="a-apt">
         <h3 class="ih"><svg class="ico" aria-hidden="true"><use href="#i-key"/></svg><span class="pt">Apartamento</span><span class="en">Apartment</span><span class="es">Apartamento</span></h3>
         <p class="pt">Torre Hype · andar 29 · apto 2909. Fechadura eletrônica: <b>a senha chega pela mensagem do Airbnb</b>.</p>
@@ -182,8 +190,8 @@ img{max-width:100%;height:auto;display:block}
       </div>
       <div class="a-car">
         <h3 class="ih"><svg class="ico" aria-hidden="true"><use href="#i-car"/></svg><span class="pt">Se vier de carro</span><span class="en">Coming by car</span><span class="es">Si vienes en auto</span></h3>
-        <p class="pt">Ao entrar, abaixe o vidro e acenda a luz interna para identificação. Use apenas as <b>vagas com faixa amarela</b>, nunca as vagas privativas (sujeito a multa). Depois de estacionar, siga a faixa amarela no chão até os elevadores corretos.</p>
-        <p class="en">When you drive in, lower the window and turn on the interior light for identification. Use only the <b>spaces marked with a yellow stripe</b>, never the private spaces (fines apply). After parking, follow the yellow line on the floor to the right elevators.</p><p class="es">Al entrar, baja la ventanilla y enciende la luz interior para identificarte. Usa solo los <b>espacios marcados con franja amarilla</b>, nunca los privados (sujeto a multa). Después de estacionar, sigue la franja amarilla del piso hasta los ascensores correctos.</p>
+        <p class="pt">A entrada da garagem é pelo <b>portão à direita da portaria</b>. Ao entrar, abaixe o vidro e acenda a luz interna para identificação. Use apenas as <b>vagas com faixa amarela</b>, nunca as vagas privativas (sujeito a multa). Depois de estacionar, siga a faixa amarela no chão até os elevadores corretos.</p>
+        <p class="en">The garage entrance is the <b>gate to the right of the front desk</b>. When you drive in, lower the window and turn on the interior light for identification. Use only the <b>spaces marked with a yellow stripe</b>, never the private spaces (fines apply). After parking, follow the yellow line on the floor to the right elevators.</p><p class="es">La entrada del garaje es por el <b>portón a la derecha de la portería</b>. Al entrar, baja la ventanilla y enciende la luz interior para identificarte. Usa solo los <b>espacios marcados con franja amarilla</b>, nunca los privados (sujeto a multa). Después de estacionar, sigue la franja amarilla del piso hasta los ascensores correctos.</p>
         <button class="lnk fly" type="button" data-f="img/flyer_vagas.webp"><span class="pt">Ver aviso das vagas</span><span class="en">See the parking notice (in Portuguese)</span><span class="es">Ver el aviso de estacionamiento (en portugués)</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button>
       </div>
     </div>
